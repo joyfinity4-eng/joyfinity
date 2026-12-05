@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JOYFINITY | আনন্দ, অসীম</title>
+<meta name="description" content="JOYFINITY: পণ্য, সার্ভিস, টেক ও বিনোদন, এক ব্র্যান্ডের চারটি জগৎ।">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Da+2:wght@500;700;800&family=Hind+Siliguri:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#FFF9EE;--surface:#fff;--ink:#1D1440;--muted:#5B5478;--line:#EADFC8;--indigo:#2B1B6B;--on:#FFF9EE;--yellow:#FFC93C;--coral:#FF5C7A;--mint:#2EC4B6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#120C2B;--surface:#1B1340;--ink:#F6EFFF;--muted:#B7ADD6;--line:#2E2460;--indigo:#4934A5;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#120C2B;--surface:#1B1340;--ink:#F6EFFF;--muted:#B7ADD6;--line:#2E2460;--indigo:#4934A5;color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.7 "Hind Siliguri","Noto Sans Bengali",sans-serif}
+h1,h2,h3{font-family:"Baloo Da 2","Hind Siliguri",sans-serif;line-height:1.2;margin:0}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:62px}
+.logo{font:800 23px "Baloo Da 2",sans-serif}.logo i{font-style:normal;color:var(--coral)}
+nav{display:flex;gap:6px}nav a{padding:6px 12px;border-radius:99px;color:var(--muted);font-weight:500;font-size:16px}
+nav a:hover,nav a.on{background:var(--indigo);color:var(--on)}
+.burger{display:none;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:6px 12px;font-size:20px}
+@media(max-width:760px){.burger{display:block}nav{display:none;position:absolute;left:0;right:0;top:62px;background:var(--bg);flex-direction:column;padding:10px 20px 16px;border-bottom:1px solid var(--line)}nav.open{display:flex}nav a{font-size:18px}}
+.hero{padding:44px 0 24px;text-align:center}
+.hero svg{width:min(70vw,340px);display:block;margin:0 auto 6px}
+.loop{fill:none;stroke:url(#g);stroke-width:18;stroke-linecap:round}
+@media(prefers-reduced-motion:no-preference){.loop{stroke-dasharray:1;animation:d 2s ease-out both}@keyframes d{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}}
+.hero h1{font-size:clamp(36px,9vw,66px);font-weight:800}
+.hero p{max-width:30em;margin:12px auto 24px;color:var(--muted);font-size:19px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn{display:inline-block;padding:12px 24px;border-radius:99px;font-weight:700;font-size:17px;border:2px solid var(--indigo);background:transparent}
+.btn.p{background:var(--indigo);color:var(--on)}
+section.s{padding:36px 0}
+h2.t{font-size:clamp(28px,5vw,40px);font-weight:800;margin-bottom:8px}.lead{color:var(--muted);margin:0 0 22px;max-width:36em}
+.grid{display:grid;gap:16px;grid-template-columns:1fr}@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
+.card{border-radius:22px 22px 22px 6px;padding:24px;color:#1D1440;display:flex;flex-direction:column;gap:6px;min-height:190px}
+.card h3{font-size:26px;font-weight:800}.card p{margin:0}.card .go{margin-top:auto;font-weight:700}
+.c-shop{background:var(--yellow)}.c-service{background:var(--mint)}.c-tech{background:#3A27A0;color:#FFF9EE}.c-play{background:var(--coral)}
+.pill{display:inline-block;padding:3px 12px;border-radius:99px;background:var(--yellow);color:#1D1440;font-weight:700;font-size:14px}
+.back{display:inline-block;margin:22px 0 4px;color:var(--muted);font-weight:500}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;margin:14px 0}
+.box ul{margin:8px 0 0;padding:0;list-style:none}.box li{padding:8px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px}
+.box li:last-child{border:0}.soon{color:var(--muted);font-size:14px;white-space:nowrap}
+.dh{border-radius:22px;padding:28px 24px;color:#1D1440;margin-top:8px}.dh h1{font-size:clamp(32px,7vw,48px);font-weight:800}.dh p{margin:6px 0 0;max-width:32em}
+form{display:grid;gap:14px}label{display:grid;gap:5px;font-weight:700;font-size:16px}
+input,select,textarea{padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);width:100%}
+textarea{min-height:110px;resize:vertical}
+.hint{color:var(--muted);font-size:15px;margin:0}
+footer{border-top:1px solid var(--line);padding:24px 0 34px;color:var(--muted);font-size:15px;text-align:center;margin-top:30px}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#home">JOY<i>∞</i>FINITY</a>
+<button class="burger" id="burger" aria-label="মেনু" aria-expanded="false">☰</button>
+<nav id="nav" aria-label="মেনু"><a href="#home">হোম</a><a href="#shop">শপ</a><a href="#service">সার্ভিস</a><a href="#tech">টেক</a><a href="#play">প্লে</a><a href="#contact">যোগাযোগ</a></nav>
+</div></header>
+
+<main class="wrap">
+<div id="v-home" class="view">
+<div class="hero">
+<svg viewBox="0 0 400 200" role="img" aria-label="অসীম চিহ্ন"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFC93C"/><stop offset=".5" stop-color="#FF5C7A"/><stop offset="1" stop-color="#2EC4B6"/></linearGradient></defs>
+<path class="loop" pathLength="1" d="M200 100 C160 30 60 30 60 100 C60 170 160 170 200 100 C240 30 340 30 340 100 C340 170 240 170 200 100 Z"/></svg>
+<h1>আনন্দের কোনো শেষ নেই</h1>
+<p>পণ্য, সার্ভিস, টেক আর বিনোদন, সবকিছু এক ব্র্যান্ডের নিচে। JOYFINITY শুরু হচ্ছে।</p>
+<div class="btns"><a class="btn p" href="#shop">শপ দেখুন</a><a class="btn" href="#contact">যোগাযোগ করুন</a></div>
+</div>
+<section class="s"><h2 class="t">এক ব্র্যান্ড, চারটি জগৎ</h2><p class="lead">প্রতিটি বিভাগের নিজস্ব পেজ আছে। ভেতরে ঢুকে দেখুন।</p>
+<div class="grid" id="cards"></div></section>
+</div>
+
+<div id="v-divs"></div>
+
+<div id="v-contact" class="view" hidden>
+<a class="back" href="#home">← হোমে ফিরুন</a>
+<section class="s" style="padding-top:8px"><h2 class="t">যোগাযোগ করুন</h2>
+<p class="lead">আপনার কথা লিখুন। বাটন চাপলে মেসেজটা সরাসরি আমাদের ইমেইল বা WhatsApp-এ তৈরি হয়ে যাবে, আপনি শুধু পাঠান চাপবেন।</p>
+<form id="cf" novalidate>
+<label>আপনার নাম<input id="fn" autocomplete="name" required></label>
+<label>ফোন বা ইমেইল<input id="fc" autocomplete="email" required></label>
+<label>কোন বিষয়ে<select id="topic"><option>সাধারণ জিজ্ঞাসা</option><option>JOY SHOP (বিক্রেতা বা ক্রেতা)</option><option>JOY SERVICE</option><option>JOY TECH</option><option>JOY PLAY</option></select></label>
+<label>বার্তা<textarea id="fm" required></textarea></label>
+<div class="btns" style="justify-content:flex-start"><button class="btn p" type="button" id="sendMail">ইমেইলে পাঠান</button><button class="btn" type="button" id="sendWa">WhatsApp-এ পাঠান</button></div>
+<p class="hint" id="msg" role="status"></p>
+</form>
+<div class="box"><b>সরাসরি</b><ul><li><span>ইমেইল</span><a href="mailto:joyfinity4@gmail.com">joyfinity4@gmail.com</a></li><li><span>ফোন</span><a href="tel:+8801707748863">০১৭০৭-৭৪৮৮৬৩</a></li></ul></div>
+</section></div>
+</main>
+<footer><div class="wrap">© <span id="yr"></span> JOYFINITY. আনন্দের কোনো শেষ নেই।</div></footer>
+
+<script>
+const $=i=>document.getElementById(i);
+const D={
+shop:{n:'JOY SHOP',b:'পণ্য',c:'c-shop',d:'পছন্দের পণ্য কেনা ও বেচার জায়গা।',f:['বিক্রেতা প্রোফাইল খোলা','নিজের পণ্যের ছবি যোগ করা','নিজের দাম ঠিক করা','পণ্যের তালিকা ও সার্চ','অর্ডার নেওয়া'],t:'JOY SHOP (বিক্রেতা বা ক্রেতা)',cta:'বিক্রেতা হতে চাই'},
+service:{n:'JOY SERVICE',b:'সার্ভিস',c:'c-service',d:'ব্যক্তি ও ব্যবসার কাজ সহজ করার সেবা।',f:['সার্ভিসের তালিকা','অনলাইনে বুকিং','কাস্টমার সাপোর্ট'],t:'JOY SERVICE',cta:'সেবা নিতে চাই'},
+tech:{n:'JOY TECH',b:'টেক',c:'c-tech',d:'ওয়েবসাইট, অ্যাপ ও ডিজিটাল সমাধান।',f:['ওয়েবসাইট তৈরি','অ্যাপ ডেভেলপমেন্ট','ডিজিটাল ডিজাইন','কাজের নমুনা'],t:'JOY TECH',cta:'প্রজেক্ট নিয়ে কথা বলুন'},
+play:{n:'JOY PLAY',b:'বিনোদন',c:'c-play',d:'গেম, ভিডিও, গল্প ও খেলনা, সবার জন্য।',f:['ভিডিও ও কনটেন্ট','গেম ও খেলনা','ক্যাটাগরি অনুযায়ী খোঁজা'],t:'JOY PLAY',cta:'আগ্রহ জানান'}};
+$('cards').innerHTML=Object.keys(D).map(k=>`<a class="card ${D[k].c}" href="#${k}"><h3>${D[k].n}</h3><p><b>${D[k].b}</b>: ${D[k].d}</p><span class="go">ভেতরে যান →</span></a>`).join('');
+$('v-divs').innerHTML=Object.keys(D).map(k=>{const x=D[k];return `<div id="v-${k}" class="view" hidden><a class="back" href="#home">← হোমে ফিরুন</a><div class="dh ${x.c}"><span class="pill">প্রস্তুতি চলছে</span><h1>${x.n}</h1><p>${x.d}</p></div><div class="box"><b>এই বিভাগে যা থাকবে</b><ul>${x.f.map(i=>`<li><span>${i}</span><span class="soon">শীঘ্রই</span></li>`).join('')}</ul></div><div class="btns" style="justify-content:flex-start"><button class="btn p" data-topic="${x.t}">${x.cta}</button></div></div>`}).join('');
+const views=['home','shop','service','tech','play','contact'];
+function route(){let h=location.hash.slice(1);if(!views.includes(h))h='home';
+views.forEach(v=>$('v-'+(v==='home'||v==='contact'?v:v)).hidden=v!==h);
+document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));
+$('nav').classList.remove('open');$('burger').setAttribute('aria-expanded','false');window.scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+$('burger').onclick=()=>{const o=$('nav').classList.toggle('open');$('burger').setAttribute('aria-expanded',o)};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-topic]');if(b){$('topic').value=b.dataset.topic;location.hash='contact'}});
+$('yr').textContent=new Date().getFullYear();
+function build(){const n=$('fn').value.trim(),c=$('fc').value.trim(),m=$('fm').value.trim();
+if(!n||!c||!m){$('msg').textContent='নাম, ফোন বা ইমেইল এবং বার্তা, তিনটাই লিখুন।';return null}
+$('msg').textContent='';return {s:'JOYFINITY: '+$('topic').value,t:'নাম: '+n+'\nযোগাযোগ: '+c+'\nবিষয়: '+$('topic').value+'\n\n'+m}}
+$('sendMail').onclick=()=>{const x=build();if(x)location.href='mailto:joyfinity4@gmail.com?subject='+encodeURIComponent(x.s)+'&body='+encodeURIComponent(x.t)};
+$('sendWa').onclick=()=>{const x=build();if(x)window.open('https://wa.me/8801707748863?text='+encodeURIComponent(x.t),'_blank','noopener')};
+</script>
+</body>
+</html>
